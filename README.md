@@ -6,7 +6,7 @@
 
 ![Typing Animation](https://waveify.onrender.com/api/typing/gradient?text=Hello%2C+I+am+Antsa&speed=60&color=%23ff0080&backgroundColor=%230a0a0a&fontSize=32&fontFamily=JetBrains+Mono%2C+monospace&width=400&height=60&cursor=true&cursorColor=%23000000&type=gradient&prompt=%24+Hello%2C+I+am+Antsa&glowEffect=true)
 <br>
-"The harder the challenge and the rarer the problem, the more interesting the project."
+##"The harder the challenge and the rarer the problem, the more interesting the project."
 <br>
 <img width="12" height="12" alt="image" src="https://github.com/user-attachments/assets/0fafcf69-8383-4e27-b62b-9529c6f3a8ef" />
  [antsa-s-portfolio.netlify.app](https://antsa-s-portfolio.netlify.app/)

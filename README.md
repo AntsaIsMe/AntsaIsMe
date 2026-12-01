@@ -25,11 +25,7 @@
 </div>
 <br clear="both">
 
-<div align="center">
 
-![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=900&amplitude=20&frequency=2&waveType=default)
-
-</div>
 
 <p align="center">
 Passionné, je teste tout : web, desktop, ML, extension
@@ -39,12 +35,12 @@ Passionné, je teste tout : web, desktop, ML, extension
 Vous avez un défi ? Je le relève
 </p>
 
-<div align="center">
-
-![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=900&amplitude=20&frequency=2&waveType=default)
-
-</div>
 
 <div align="center">
 <img src="./assets/skills-diagram.svg" alt="Skills diagram" width="700"/>
+</div>
+µ<div align="center">
+
+![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=900&amplitude=20&frequency=2&waveType=default)
+
 </div>

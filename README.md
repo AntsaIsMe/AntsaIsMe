@@ -1,6 +1,6 @@
 <div align="center">
 
-<table>
+<table border="0">
 <tr>
 <td align="left" valign="middle" width="650">
 
@@ -14,7 +14,7 @@
 <td align="center" valign="middle" width="160">
 
 <br>
-<img src="https://media1.tenor.com/m/cf80gFXg85MAAAAC/senku-dr-stone.gif" width="150"/>
+<img src="https://media1.tenor.com/m/cf80gFXg85MAAAAC/senku-dr-stone.gif" width="150" style="border-radius: 10px;"/>
 <br>
 
 </td>

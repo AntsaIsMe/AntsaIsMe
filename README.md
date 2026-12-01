@@ -5,7 +5,9 @@
 <td align="left" valign="middle" width="650">
 
 ![Typing Animation](https://waveify.onrender.com/api/typing/gradient?text=Hello%2C+I+am+Antsa&speed=60&color=%23ff0080&backgroundColor=%230a0a0a&fontSize=32&fontFamily=JetBrains+Mono%2C+monospace&width=400&height=60&cursor=true&cursorColor=%23000000&type=gradient&prompt=%24+Hello%2C+I+am+Antsa&glowEffect=true)
+<br>
 "The hardest and rare it is, the more interesting the thing is"
+<br>
 [antsa-s-portfolio.netlify.app](https://antsa-s-portfolio.netlify.app/)
 
 </td>

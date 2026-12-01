@@ -27,10 +27,10 @@
 
 
 
-<p align="center">
-Passionné, je teste tout : web, desktop, ML, extension
+<p>
+Passionné par l'informatique, je teste tout : web, desktop, ML, extension, robotique. Je suis toujours prêt à apprendre
 <br><br>
-Étudiant à l'ENI Fianarantsoa, je suis spécialisé en Ingénierie Logicielle et Systèmes d'Information
+Étudiant à l'ENI Fianarantsoa, je suis spécialisé en Ingénierie Logicielle et Systèmes d'Information.
 <br><br>
 Vous avez un défi ? Je le relève
 </p>
@@ -39,7 +39,7 @@ Vous avez un défi ? Je le relève
 <div align="center">
 <img src="./assets/skills-diagram.svg" alt="Skills diagram" width="700"/>
 </div>
-µ<div align="center">
+<div align="center">
 
 ![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=900&amplitude=20&frequency=2&waveType=default)
 

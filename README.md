@@ -12,10 +12,10 @@
  Portfolio icons created by Magnific - Flaticon</a>[antsa-s-portfolio.netlify.app](https://antsa-s-portfolio.netlify.app/)
 
 </td>
-<td align="center" valign="middle" width="180">
+<td align="center" valign="middle" width="250">
 
 <br>
-<img src="https://media1.tenor.com/m/cf80gFXg85MAAAAC/senku-dr-stone.gif" width="170"  style="border-radius:10px !important; overflow:hidden;"/>
+<img src="https://media1.tenor.com/m/cf80gFXg85MAAAAC/senku-dr-stone.gif" width="200"  style="border-radius:10px !important; overflow:hidden;"/>
 <br>
 
 </td>

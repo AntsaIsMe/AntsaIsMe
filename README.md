@@ -2,7 +2,7 @@
 
 <table>
 <tr>
-<td align="left" valign="middle">
+<td align="left" valign="middle" width="650">
 
 ### Hi, I'm Antsa
 "The hardest and rare it is, the more interesting the thing is"
@@ -10,15 +10,18 @@
 [antsa-s-portfolio.netlify.app](https://antsa-s-portfolio.netlify.app/)
 
 </td>
-<td align="center" valign="middle" width="20"></td>
-<td align="center" valign="middle">
-<img src="https://media1.tenor.com/m/BCms2VWBCx4AAAAC/dr-stone-dcst.gif" width="150"/>
+<td width="40"></td>
+<td align="center" valign="middle" width="160">
+
+<br>
+<img src="https://media1.tenor.com/m/cf80gFXg85MAAAAC/senku-dr-stone.gif" width="150"/>
+<br>
+
 </td>
 </tr>
 </table>
 
 </div>
-
 <br clear="both">
 
 <div align="center">

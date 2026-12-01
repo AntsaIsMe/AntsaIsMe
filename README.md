@@ -32,7 +32,7 @@ Passionné par l'informatique, je teste tout : web, desktop, ML, extension, robo
 <br><br>
 Étudiant à l'ENI Fianarantsoa, je suis spécialisé en Ingénierie Logicielle et Systèmes d'Information.
 <br><br>
-Vous avez un défi ? Je le relève
+Vous avez un défi pour moi? Je le relève avec plaisir, Contactez moi tout de suite
 </p>
 
 

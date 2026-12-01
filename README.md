@@ -1,16 +1,30 @@
-## Hi there, I'm Antsa
+<div align="center">
 
-My portfolio : https://antsa-s-portfolio.netlify.app/
+![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
 
-<img src="https://img.shields.io/badge/Role-Fullstack%20Developer-0A66C2" alt="Fullstack Developer" />
+</div>
 
-I'm a fullstack developer who likes building practical apps, tools, and experiments across web and backend stacks.
+### Hi, I'm Antsa
+### "The hardest and rare it is, the more interesting the thing is"
 
-Bio: I enjoy turning ideas into real projects, from browser extensions and APIs to CLI tooling.
+🔗 **Portfolio** : [antsa-s-portfolio.netlify.app](https://antsa-s-portfolio.netlify.app/)
 
-- <img src="https://img.shields.io/badge/Stack-Tech-4CAF50" alt="Tech stack" /> I work with **JavaScript/Node.js**, **Java**, **C#**, **PHP**, and **Vue**
-- <img src="https://img.shields.io/badge/Focus-Tooling-FF9800" alt="Tooling" /> I enjoy creating CLI and automation tools (like **nodiBranch**)
-- <img src="https://img.shields.io/badge/Style-Build%20%26%20Learn-9C27B0" alt="Build and learn" /> I build product ideas and learning projects
-- <img src="https://img.shields.io/badge/Mindset-Hands--On-607D8B" alt="Hands-on mindset" /> I'm always learning by trying new technologies
+<div align="center">
 
-Thanks for stopping by!
+![Dr Stone Xeno](https://media1.tenor.com/m/BCms2VWBCx4AAAAC/dr-stone-dcst.gif)
+
+</div>
+
+Passionné, je teste tout : web, desktop, ML, extension
+
+Étudiant à l'ENI Fianarantsoa, je suis spécialisé en Ingénierie Logicielle et Systèmes d'Information
+
+Vous avez un défi ? Je le relève 🚀
+
+<br>
+
+<div align="center">
+
+<img src="./assets/skills-diagram.svg" alt="Skills diagram" width="100%"/>
+
+</div>

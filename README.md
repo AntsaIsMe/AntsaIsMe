@@ -41,6 +41,5 @@ Vous avez un défi pour moi? Je le relève avec plaisir, Contactez moi tout de s
 </div>
 <div align="center">
 
-![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=900&amplitude=20&frequency=2&waveType=default)
-
+![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
 </div>

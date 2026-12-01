@@ -11,7 +11,7 @@
   </tr>
 </table>
 
-![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=100&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
+![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
 
 <p align="center">
 Passionné, je teste tout : web, desktop, ML, extension
@@ -21,7 +21,7 @@ Passionné, je teste tout : web, desktop, ML, extension
 Vous avez un défi ? Je le relève 
 </p>
 
-![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=100&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
+![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
 
 <div align="center">
 <img src="./assets/skills-diagram.svg" alt="Skills diagram" width="100%"/>

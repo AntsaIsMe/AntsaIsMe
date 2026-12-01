@@ -8,7 +8,8 @@
 <br>
 "The hardest and rare it is, the more interesting the thing is"
 <br>
-<a href="https://www.flaticon.com/free-icons/portfolio" title="portfolio icons"> Portfolio icons created by Magnific - Flaticon</a>[antsa-s-portfolio.netlify.app](https://antsa-s-portfolio.netlify.app/)
+<img width="12" height="12" alt="image" src="https://github.com/user-attachments/assets/0fafcf69-8383-4e27-b62b-9529c6f3a8ef" />
+ Portfolio icons created by Magnific - Flaticon</a>[antsa-s-portfolio.netlify.app](https://antsa-s-portfolio.netlify.app/)
 
 </td>
 <td align="center" valign="middle" width="180">

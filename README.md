@@ -1,4 +1,4 @@
-<img align="right" width="200" src="https://tenor.com/fr/view/senku-dr-stone-serious-anime-what-gif-8214341971148338067" />
+<img align="right" width="200" src="https://media1.tenor.com/m/cf80gFXg85MAAAAC/senku-dr-stone.gif" />
 
 ### Hi, I'm Antsa
 "The hardest and rare it is, the more interesting the thing is"

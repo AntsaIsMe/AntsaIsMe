@@ -1,3 +1,4 @@
+<br>
 <img align="right" width="200" src="https://media1.tenor.com/m/cf80gFXg85MAAAAC/senku-dr-stone.gif" />
 
 ### Hi, I'm Antsa
@@ -5,7 +6,6 @@
 
 [antsa-s-portfolio.netlify.app](https://antsa-s-portfolio.netlify.app/)
 
-<br clear="both">
 
 <div align="center">
 

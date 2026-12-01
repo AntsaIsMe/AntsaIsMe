@@ -11,11 +11,10 @@
 <a href="https://www.flaticon.com/free-icons/portfolio" title="portfolio icons"> Portfolio icons created by Magnific - Flaticon</a>[antsa-s-portfolio.netlify.app](https://antsa-s-portfolio.netlify.app/)
 
 </td>
-<td width="40"></td>
-<td align="center" valign="middle" width="160">
+<td align="center" valign="middle" width="180">
 
 <br>
-<img src="https://media1.tenor.com/m/cf80gFXg85MAAAAC/senku-dr-stone.gif" width="150"  style="border-radius:10px !important; overflow:hidden;"/>
+<img src="https://media1.tenor.com/m/cf80gFXg85MAAAAC/senku-dr-stone.gif" width="170"  style="border-radius:10px !important; overflow:hidden;"/>
 <br>
 
 </td>
